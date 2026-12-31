@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore artificial intelligence systems that plan, use tools, retrieve information, and act over multiple steps. Build and evaluate agents for software development, mathematics, the natural sciences, finance, and other faculty-approved domains. Weekly labs emphasize testing, evidence, reliability, and human oversight.">
+  <meta name="color-scheme" content="light">
+  <title>Week 06 · Evaluation: how do you know it works? · CSCI 493-1</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <aside class="preview-banner" aria-label="Course status">
+    <div class="container preview-banner__inner">
+      <p><strong>Spring 2027 planning draft</strong><span>Course details and assessment weights remain subject to approval</span></p>
+      <a href="../syllabus.html#grading">View proposed assessment</a>
+    </div>
+  </aside>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="course-brand" href="../index.html" aria-label="Agentic AI and Its Applications home">
+        <span><strong>Agentic AI and Its Applications</strong><small>CSCI 493-1 · Spring 2027</small></span>
+      </a>
+      <nav aria-label="Primary navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="../start-here.html">Start here</a></li><li><a href="../syllabus.html">Syllabus</a></li><li><a href="../schedule.html">Schedule</a></li><li><a href="../modules.html" aria-current="page">Modules</a></li><li><a href="../assignments.html">Assignments</a></li><li><a href="../project.html">Research project</a></li><li><a href="../setup.html">Setup</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main-content">
+<div class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../modules.html">Modules</a><span aria-hidden="true">/</span><a href="../schedule.html#technical-core">Technical core</a><span aria-hidden="true">/</span><span aria-current="page">Week 06</span></nav></div>
+<div class="container"><header class="page-header"><div><p class="eyebrow">Technical core · Week 06</p><h1>Evaluation: how do you know it works?</h1><p class="lead">Construct a small, stratified golden task set with expected evidence or outcomes.</p></div><div class="page-header__aside"><span class="meta-chip">100-minute seminar</span></div></header></div>
+<section class="section container lesson-layout">
+  <div class="lesson-main">
+    <section class="lesson-block"><p class="eyebrow">By the end of this module</p><h2>Learning objectives</h2><ol class="objective-list"><li>Construct a small, stratified golden task set with expected evidence or outcomes.</li><li>Measure task success, retrieval quality, groundedness, trajectory correctness, cost, and latency.</li><li>Explain where LLM-as-judge and human review can each mislead an evaluation.</li></ol></section>
+    <section class="lesson-block"><p class="eyebrow">Concepts</p><h2>What we will examine</h2><ul class="topic-list"><li>Golden sets and task coverage</li><li>Deterministic checks and rubric-based judging</li><li>Baselines, ablations, and paired comparisons</li><li>Judge bias, variance, and human review</li></ul></section>
+    <section class="lesson-block lab-block"><p class="eyebrow">In-class lab</p><h2>Build a scorecard</h2><ol class="lab-steps"><li>Create at least 12 tasks spanning ordinary cases, boundary cases, insufficient evidence, and false premises.</li><li>Run deterministic checks and an LLM judge on the baseline and revised workflow.</li><li>Hand-review a disagreement sample and report where the judge’s rubric failed.</li></ol><div class="evidence"><h3>Evidence checkpoint</h3><p>A task set, reproducible run configuration, baseline comparison, and a short judge-disagreement analysis.</p></div></section>
+    <section class="deliverable"><p class="eyebrow">Graded or mentored checkpoint</p><h2>What to carry forward</h2><p>Project touchpoint: draft your project’s evaluation table, including a baseline and one human check.</p></section>
+  </div>
+  <aside class="lesson-aside"><section><p class="eyebrow">Before class</p><h2>Preparation</h2><ol class="reading-list"><li><a href="https://arxiv.org/abs/2309.15217" target="_blank" rel="noopener noreferrer">Es et al., “RAGAS: Automated Evaluation of Retrieval Augmented Generation”</a><p>Map the metrics to your own RAG failure modes.</p></li><li><a href="https://arxiv.org/abs/2303.16634" target="_blank" rel="noopener noreferrer">Liu et al., “G-Eval”</a><p>Read critically: what does agreement with a judge actually establish?</p></li><li><a href="https://arxiv.org/abs/2306.05685" target="_blank" rel="noopener noreferrer">Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena”</a><p>Selections on judge limitations and agreement.</p></li></ol><p class="aside-note">Bring one question or contested claim from the preparation into the opening discussion.</p></section><section class="aside-details"><h3>Course connection</h3><p><a href="../project.html#evaluation">Project evaluation guide</a></p><p><a href="../setup.html">Technical setup</a></p><p><a href="../project.html#disclosure">AI-use disclosure</a></p></section></aside>
+</section>
+<nav class="container pager" aria-label="Adjacent modules"><a href="week-05.html" rel="prev"><span>Previous</span>Week 05</a><a href="week-07.html" rel="next"><span>Next</span>Week 07</a></nav>
+</main>
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div><p class="eyebrow">CSCI 493-1 · CRN 13516</p><p><strong>Agentic AI and Its Applications</strong><br>Spring 2027 · Tuesdays, 8:30–10:20 a.m.</p></div>
+      <div><p class="eyebrow">Instructor</p><p>Huihuo Zheng<br><a href="mailto:huihuo.zheng@wheaton.edu">huihuo.zheng@wheaton.edu</a></p></div>
+      <div><p class="eyebrow">Course status</p><p>Planning draft for Spring 2027.<br><a href="../syllabus.html">Read the draft syllabus</a></p></div>
+    </div>
+  </footer>
+</body>
+</html>

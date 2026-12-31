@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore artificial intelligence systems that plan, use tools, retrieve information, and act over multiple steps. Build and evaluate agents for software development, mathematics, the natural sciences, finance, and other faculty-approved domains. Weekly labs emphasize testing, evidence, reliability, and human oversight.">
+  <meta name="color-scheme" content="light">
+  <title>Technical setup · CSCI 493-1</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <aside class="preview-banner" aria-label="Course status">
+    <div class="container preview-banner__inner">
+      <p><strong>Spring 2027 planning draft</strong><span>Course details and assessment weights remain subject to approval</span></p>
+      <a href="syllabus.html#grading">View proposed assessment</a>
+    </div>
+  </aside>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="course-brand" href="index.html" aria-label="Agentic AI and Its Applications home">
+        <span><strong>Agentic AI and Its Applications</strong><small>CSCI 493-1 · Spring 2027</small></span>
+      </a>
+      <nav aria-label="Primary navigation"><ul><li><a href="index.html">Home</a></li><li><a href="start-here.html">Start here</a></li><li><a href="syllabus.html">Syllabus</a></li><li><a href="schedule.html">Schedule</a></li><li><a href="modules.html">Modules</a></li><li><a href="assignments.html">Assignments</a></li><li><a href="project.html">Research project</a></li><li><a href="setup.html" aria-current="page">Setup</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main-content">
+<div class="container"><header class="page-header"><div><p class="eyebrow">Technical preparation</p><h1>Technical setup</h1><p class="lead">Complete these checks before the first hands-on class. Course-specific endpoint addresses and model identifiers will be distributed through the institution’s approved channels and are not included in this preview.</p></div><div class="page-header__aside"><span class="meta-chip">Before Week 1</span></div></header></div>
+<section class="section container setup-layout"><div>
+  <ol class="setup-steps">
+    <li><section><p class="eyebrow">Core tools</p><h2>Python, Git, and an editor</h2><p>Install a current Python 3 release, Git, and VS Code or your preferred editor. Use a separate virtual environment for course packages.</p><pre><code>python3 --version
+git --version
+mkdir csci493-labs && cd csci493-labs
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install openai</code></pre><p>On Windows, activate the environment with <code>.venv\Scripts\activate</code> in the appropriate shell.</p></section></li>
+    <li><section><p class="eyebrow">Model access</p><h2>Verify the approved inference route</h2><p>Use the endpoint and account assigned by the instructor. Export credentials only in the current terminal session using the documented authentication flow. Do not save tokens in source files, notebooks, shell profiles committed to Git, browser forms, or screenshots.</p><pre><code># Illustrative variable name only; follow the assigned provider’s instructions.
+export ALCF_TOKEN="paste-the-current-token-here"
+python -c "import os; print('Token present:', bool(os.environ.get('ALCF_TOKEN')))"</code></pre><p>The output should show <code>Token present: True</code>. Remove credentials from shared terminal logs or recordings and refresh expiring tokens before class.</p></section></li>
+    <li><section><p class="eyebrow">Coding agent</p><h2>Configure least-privilege tool use</h2><p>Install the approved coding-agent client and select the course-supported model route. Test it first in a small practice repository—not in personal files, another research project, or a directory containing secrets.</p><ul class="check-list"><li>Require review before applying edits or running commands.</li><li>Limit the agent’s workspace to the lab or project directory.</li><li>Keep tests enabled and inspect diffs before accepting changes.</li><li>Deny access to credentials, unrelated repositories, and destructive operations.</li><li>Confirm which prompts, traces, or telemetry leave the local machine.</li></ul></section></li>
+    <li><section><p class="eyebrow">Reproducibility</p><h2>Create a traceable project folder</h2><p>Keep code, small public test fixtures, and documentation in version control. Store large datasets and generated caches outside Git where appropriate. Record model settings and package dependencies with each evaluation run.</p><pre><code>csci493-project/
+├── README.md          # question, setup, run, evaluation
+├── src/               # focused implementation
+├── tests/             # deterministic regression checks
+├── evaluation/        # task sets, rubrics, scorecards
+├── traces/            # sanitized representative traces
+└── requirements.txt   # captured package dependencies</code></pre><p>Never commit credentials or private student records. Add local environment files and generated secret-bearing traces to <code>.gitignore</code> before running an agent.</p></section></li>
+  </ol>
+</div><aside class="sidebar-stack setup-aside"><section class="info-card info-card--accent"><p class="eyebrow">Preflight check</p><h2>Before every lab</h2><ul class="compact-list"><li>Python environment activates</li><li>Current model token is available</li><li>Approved model route responds</li><li>Coding agent opens in the lab folder</li><li>Tests run before agent edits</li><li>Secrets are outside the workspace</li></ul></section><section class="info-card"><p class="eyebrow">Support</p><h2>Bring a reproducible problem</h2><p>When asking for help, include the command you ran, the sanitized error text, your Python and operating-system versions, and what changed since the last successful run. Never include a token.</p><a class="text-link" href="mailto:huihuo.zheng@wheaton.edu">Email the instructor</a></section></aside></section>
+<section class="section section--tint"><div class="container"><div class="section-heading"><p class="eyebrow">Troubleshooting</p><h2>Diagnose before changing everything</h2></div>
+  <div class="table-wrap"><table><thead><tr><th scope="col">Symptom</th><th scope="col">Likely cause</th><th scope="col">Next safe check</th></tr></thead><tbody>
+    <tr><th scope="row">Authentication fails</th><td>Expired token, wrong account, or a token loaded in another terminal</td><td>Renew credentials, restart the client in the same terminal, and verify the assigned account. Do not paste the token into a bug report.</td></tr>
+    <tr><th scope="row">Model is unavailable</th><td>Rotated deployment or incorrect model identifier</td><td>Check the provider’s current model list and use only the course-approved replacement.</td></tr>
+    <tr><th scope="row">Rate limit or timeout</th><td>Quota exhaustion, large context, or too many parallel calls</td><td>Stop retries, reduce concurrency and task size, and preserve the failed-request metadata without credentials.</td></tr>
+    <tr><th scope="row">Agent edits the wrong files</th><td>Broad workspace or missing task constraints</td><td>Stop the run, discard unintended changes using your normal reviewed version-control workflow, narrow permissions, and rerun a smaller task.</td></tr>
+    <tr><th scope="row">Evaluation cannot be reproduced</th><td>Unrecorded model, prompt, package, data, or sampling configuration</td><td>Freeze the configuration, record the missing metadata, and rerun a small fixed subset before the full task set.</td></tr>
+  </tbody></table></div>
+</div></section>
+</main>
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div><p class="eyebrow">CSCI 493-1 · CRN 13516</p><p><strong>Agentic AI and Its Applications</strong><br>Spring 2027 · Tuesdays, 8:30–10:20 a.m.</p></div>
+      <div><p class="eyebrow">Instructor</p><p>Huihuo Zheng<br><a href="mailto:huihuo.zheng@wheaton.edu">huihuo.zheng@wheaton.edu</a></p></div>
+      <div><p class="eyebrow">Course status</p><p>Planning draft for Spring 2027.<br><a href="syllabus.html">Read the draft syllabus</a></p></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore artificial intelligence systems that plan, use tools, retrieve information, and act over multiple steps. Build and evaluate agents for software development, mathematics, the natural sciences, finance, and other faculty-approved domains. Weekly labs emphasize testing, evidence, reliability, and human oversight.">
+  <meta name="color-scheme" content="light">
+  <title>Week 02 · The plan → act → observe loop · CSCI 493-1</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <aside class="preview-banner" aria-label="Course status">
+    <div class="container preview-banner__inner">
+      <p><strong>Spring 2027 planning draft</strong><span>Course details and assessment weights remain subject to approval</span></p>
+      <a href="../syllabus.html#grading">View proposed assessment</a>
+    </div>
+  </aside>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="course-brand" href="../index.html" aria-label="Agentic AI and Its Applications home">
+        <span><strong>Agentic AI and Its Applications</strong><small>CSCI 493-1 · Spring 2027</small></span>
+      </a>
+      <nav aria-label="Primary navigation"><ul><li><a href="../index.html">Home</a></li><li><a href="../start-here.html">Start here</a></li><li><a href="../syllabus.html">Syllabus</a></li><li><a href="../schedule.html">Schedule</a></li><li><a href="../modules.html" aria-current="page">Modules</a></li><li><a href="../assignments.html">Assignments</a></li><li><a href="../project.html">Research project</a></li><li><a href="../setup.html">Setup</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main-content">
+<div class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../modules.html">Modules</a><span aria-hidden="true">/</span><a href="../schedule.html#foundations">Foundations</a><span aria-hidden="true">/</span><span aria-current="page">Week 02</span></nav></div>
+<div class="container"><header class="page-header"><div><p class="eyebrow">Foundations · Week 02</p><h1>The plan → act → observe loop</h1><p class="lead">Explain how next-token prediction supports—and does not guarantee—multi-step behavior.</p></div><div class="page-header__aside"><span class="meta-chip">100-minute seminar</span></div></header></div>
+<section class="section container lesson-layout">
+  <div class="lesson-main">
+    <section class="lesson-block"><p class="eyebrow">By the end of this module</p><h2>Learning objectives</h2><ol class="objective-list"><li>Explain how next-token prediction supports—and does not guarantee—multi-step behavior.</li><li>Implement a minimal tool-using loop with an explicit stopping condition.</li><li>Diagnose malformed calls, poor observations, looping, and premature termination from a trace.</li></ol></section>
+    <section class="lesson-block"><p class="eyebrow">Concepts</p><h2>What we will examine</h2><ul class="topic-list"><li>Tool schemas and structured calls</li><li>Short-term and persistent memory</li><li>Stopping conditions and budgets</li><li>Trajectory debugging</li></ul></section>
+    <section class="lesson-block lab-block"><p class="eyebrow">In-class lab</p><h2>Instrument a minimal agent</h2><ol class="lab-steps"><li>Complete a provided Python loop that selects between a calculator and a small document retriever.</li><li>Record each model request, tool argument, observation, latency, and stopping decision in structured form.</li><li>Induce one incorrect tool call and one retrieval miss; revise the loop or prompt and compare the traces.</li></ol><div class="evidence"><h3>Evidence checkpoint</h3><p>Two paired traces that show what changed after your intervention, not only a better final response.</p></div></section>
+    
+  </div>
+  <aside class="lesson-aside"><section><p class="eyebrow">Before class</p><h2>Preparation</h2><ol class="reading-list"><li><a href="https://lilianweng.github.io/posts/2023-06-23-agent/" target="_blank" rel="noopener noreferrer">Lilian Weng, “LLM-Powered Autonomous Agents” (2023)</a><p>Read the planning, memory, and tool-use sections.</p></li><li><a href="https://arxiv.org/abs/2210.03629" target="_blank" rel="noopener noreferrer">Yao et al., “ReAct: Synergizing Reasoning and Acting in Language Models”</a><p>Optional conceptual extension.</p></li></ol><p class="aside-note">Bring one question or contested claim from the preparation into the opening discussion.</p></section><section class="aside-details"><h3>Course connection</h3><p><a href="../project.html#evaluation">Project evaluation guide</a></p><p><a href="../setup.html">Technical setup</a></p><p><a href="../project.html#disclosure">AI-use disclosure</a></p></section></aside>
+</section>
+<nav class="container pager" aria-label="Adjacent modules"><a href="week-01.html" rel="prev"><span>Previous</span>Week 01</a><a href="week-03.html" rel="next"><span>Next</span>Week 03</a></nav>
+</main>
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div><p class="eyebrow">CSCI 493-1 · CRN 13516</p><p><strong>Agentic AI and Its Applications</strong><br>Spring 2027 · Tuesdays, 8:30–10:20 a.m.</p></div>
+      <div><p class="eyebrow">Instructor</p><p>Huihuo Zheng<br><a href="mailto:huihuo.zheng@wheaton.edu">huihuo.zheng@wheaton.edu</a></p></div>
+      <div><p class="eyebrow">Course status</p><p>Planning draft for Spring 2027.<br><a href="../syllabus.html">Read the draft syllabus</a></p></div>
+    </div>
+  </footer>
+</body>
+</html>
